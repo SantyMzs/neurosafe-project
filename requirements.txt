@@ -1,0 +1,5 @@
+redis
+neo4j
+streamlit
+pandas
+python-dotenv

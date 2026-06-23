@@ -1,0 +1,23 @@
+PASOS PARA SUBIR ESTE PROYECTO A GITHUB
+
+1. Crea un repositorio publico en GitHub con este nombre:
+
+neurosafe-project
+
+2. No marques README, .gitignore ni licencia.
+
+3. Abre esta carpeta en Visual Studio Code.
+
+4. En la terminal ejecuta:
+
+git init
+git add .
+git commit -m "Primer commit de neurosafe project"
+git branch -M main
+git remote add origin https://github.com/SantyMzs/neurosafe-project.git
+git push -u origin main
+
+5. Si aparece el error remote origin already exists, ejecuta:
+
+git remote set-url origin https://github.com/SantyMzs/neurosafe-project.git
+git push -u origin main
